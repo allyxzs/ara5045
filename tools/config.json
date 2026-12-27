@@ -1,0 +1,33 @@
+{
+ "n": 5045,
+ "name": "Digital Colouring Planner",
+ "function": "Local digital colouring planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#e9c46a",
+ "layout": "atelier",
+ "port": 50450,
+ "defaults": [
+  38.0,
+  9.5,
+  1.0,
+  10.0
+ ],
+ "result": [
+  28.5,
+  2.85,
+  19.5,
+  25.0
+ ],
+ "inputs": [
+  "Planned coloured pages",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"44\" cy=\"44\" r=\"20\" fill=\"#e9c46a\" opacity=\"0.55\"/><circle cx=\"76\" cy=\"44\" r=\"20\" fill=\"#e9c46a\" opacity=\"0.3\"/><circle cx=\"60\" cy=\"72\" r=\"20\" fill=\"none\" stroke=\"#e9c46a\" stroke-width=\"6\"/><path d=\"M30 104 h60\" stroke=\"#e9c46a\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
