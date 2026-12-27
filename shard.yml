@@ -1,0 +1,10 @@
+name: ara5045
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Digital Colouring Planner — Local digital colouring planner with goals, tasks, deadlines and on-device reminders (ARA 5045, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5045:
+    main: src/main.cr
